@@ -2,9 +2,9 @@
 ![snake gif](https://github.com/Measum-Shah/Measum-Shah/blob/output/github-snake-dark.svg)
 
 # About Me:
-My name is Measum Shah. I am a Computer Science student and a full-stack web developer from Pakistan. I mostly work with the MERN stack, React, Node.js, MongoDB, and modern UI/UX design. I am passionate about building real-world software projects such as e-commerce platforms, advertisement management systems, and machine learning applications.
+Full-Stack & AI Automation Engineer | CS Undergraduate at COMSATS University Islamabad (Vehari Campus)
 
-Along with web development, I am also exploring machine learning, AI agents, and automation to grow my skills in modern technology. I enjoy solving problems, building practical systems, and helping other students learn development through tech communities like Dev Connect.
+I am a software engineer with 2.5+ years of experience building production web, mobile, and AI-driven automation systems for commercial clients and research-oriented projects. I focus on clean UI/UX, strict data and schema integrity, and turning complex business or technical workflows into reliable, maintainable products.
 
 
 # Tech Stack:
