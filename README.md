@@ -2,8 +2,7 @@
 ![snake gif](https://github.com/Measum-Shah/Measum-Shah/blob/output/github-snake-dark.svg)
 
 # About Me:
-Full-Stack & AI Automation Engineer | CS Undergraduate at COMSATS University Islamabad (Vehari Campus)
-I am a software engineer with 2.5+ years of experience building production web, mobile, and AI-driven automation systems for commercial clients and research-oriented projects. I focus on clean UI/UX, strict data and schema integrity, and turning complex business or technical workflows into reliable, maintainable products.
+Full-Stack & AI Automation Engineer : I am a software engineer with 2.5+ years of experience building production web, mobile, and AI-driven automation systems for commercial clients and research-oriented projects. I focus on clean UI/UX, strict data and schema integrity, and turning complex business or technical workflows into reliable, maintainable products.
 
 
 # Tech Stack:
